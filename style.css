@@ -1,0 +1,1172 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #07111f;
+  color: #e8f0ff;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  padding: 20px 6%;
+  background: #0b1728;
+  border-bottom: 1px solid #20334c;
+}
+
+.brand {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+.brand span,
+.hero h1 span {
+  color: #35c9bd;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+}
+
+nav a {
+  color: #b9c9df;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #35c9bd;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 22px;
+}
+
+.hero {
+  padding: 85px 0 75px;
+}
+
+.eyebrow {
+  color: #35c9bd;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: clamp(34px, 7vw, 62px);
+  line-height: 1.15;
+  margin-bottom: 22px;
+}
+
+.hero > p:not(.eyebrow) {
+  max-width: 570px;
+  color: #a9bad1;
+  margin-bottom: 28px;
+}
+
+.button,
+button {
+  display: inline-block;
+  background: #35c9bd;
+  color: #07111f;
+  border: none;
+  border-radius: 7px;
+  padding: 12px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+section:not(.hero) {
+  padding: 45px 0;
+}
+
+section h2 {
+  font-size: clamp(25px, 5vw, 36px);
+  margin-bottom: 12px;
+}
+
+section > p:not(.eyebrow) {
+  color: #a9bad1;
+}
+
+.panel {
+  margin-top: 24px;
+  padding: 24px;
+  background: #0d1c30;
+  border: 1px solid #223851;
+  border-radius: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 9px;
+  color: #c9d8eb;
+}
+
+select {
+  width: 100%;
+  max-width: 320px;
+  display: block;
+  padding: 12px;
+  margin-bottom: 15px;
+  color: #ffffff;
+  background: #142842;
+  border: 1px solid #344c68;
+  border-radius: 7px;
+}
+
+#status {
+  margin-top: 16px;
+  color: #35c9bd;
+  overflow-wrap: anywhere;
+}
+
+.data-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 14px;
+  margin-top: 22px;
+}
+
+.data-card {
+  padding: 18px;
+  background: #12243b;
+  border: 1px solid #263e59;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.data-card p {
+  color: #a9bad1;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.data-card h3 {
+  color: #ffffff;
+  font-size: 21px;
+}
+
+.source {
+  font-size: 12px;
+  margin-top: 18px;
+}
+
+#about {
+  border-top: 1px solid #20334c;
+  margin-top: 25px;
+}
+
+footer {
+  padding: 25px 20px;
+  text-align: center;
+  color: #8296b1;
+  background: #0b1728;
+  font-size: 12px;
+}
+
+@media (max-width: 500px) {
+  header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .hero {
+    padding-top: 60px;
+  }
+
+  .panel {
+    padding: 16px;
+  }
+}
+
+/* Country Comparison - Professional Design */
+#comparison,
+main > section:has(#compareOutput) {
+  margin: 30px auto;
+  padding: 24px;
+  max-width: 1000px;
+  background: #0b1d33;
+  border: 1px solid #203b56;
+  border-radius: 18px;
+  color: #f1f5f9;
+}
+
+#comparison h2,
+main > section:has(#compareOutput) h2 {
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+#comparison select,
+main > section:has(#compareOutput) select {
+  display: block;
+  width: 100%;
+  margin: 12px 0;
+  padding: 13px;
+  border: 1px solid #36516b;
+  border-radius: 10px;
+  background: #102740;
+  color: #ffffff;
+  font-size: 16px;
+}
+
+#comparison button,
+main > section:has(#compareOutput) button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #14b8a6;
+  color: #06251f;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+#comparisonResults,
+#compareOutput {
+  margin-top: 20px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+#comparisonResults .data-card,
+#compareOutput .data-card {
+  margin: 12px 0;
+  padding: 18px;
+  background: #102740;
+  border: 1px solid #294760;
+  border-radius: 12px;
+}
+
+#comparisonResults .data-card h3,
+#compareOutput .data-card h3 {
+  color: #5eead4;
+  margin-bottom: 8px;
+}
+
+
+/* EconoWorld 3D Earth Explorer */
+#earth-section {
+  position: relative;
+  overflow: hidden;
+  margin: 28px auto;
+  width: calc(100% - 32px);
+  max-width: 1200px;
+  border: 1px solid rgba(60, 190, 255, 0.35);
+  border-radius: 22px;
+  background: radial-gradient(ellipse at center, #102c50 0%, #06101f 65%, #020711 100%);
+  box-shadow: 0 0 35px rgba(0, 145, 255, 0.12);
+  color: #eaf7ff;
+}
+
+.earth-heading {
+  position: relative;
+  z-index: 2;
+  padding: 24px 20px 0;
+  text-align: center;
+}
+
+.earth-heading h2 {
+  color: #8bdcff;
+  font-size: clamp(20px, 4vw, 30px);
+  letter-spacing: 0.5px;
+}
+
+.earth-heading p {
+  margin-top: 8px;
+  color: #a8bfd8;
+  font-size: 14px;
+}
+
+#earth-globe {
+  width: 100%;
+  height: 380px;
+  cursor: grab;
+}
+
+#earth-globe:active {
+  cursor: grabbing;
+}
+
+@media (max-width: 600px) {
+  #earth-section {
+    width: calc(100% - 20px);
+    margin: 18px auto;
+    border-radius: 16px;
+  }
+
+  #earth-globe {
+    height: 300px;
+  }
+
+  .earth-heading {
+    padding-top: 20px;
+  }
+}
+
+/* EconoWorld Intelligence Terminal Upgrade */
+:root {
+  --terminal-bg: #070b12;
+  --terminal-panel: #0d1420;
+  --terminal-border: #263449;
+  --terminal-text: #e6edf7;
+  --terminal-muted: #93a4ba;
+  --terminal-accent: #35c9bd;
+}
+
+body {
+  background: var(--terminal-bg);
+  color: var(--terminal-text);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(7, 11, 18, 0.96);
+  border-bottom: 1px solid var(--terminal-border);
+  backdrop-filter: blur(12px);
+}
+
+.brand {
+  font-size: 21px;
+  letter-spacing: -0.4px;
+}
+
+.brand span {
+  color: var(--terminal-accent);
+}
+
+nav a {
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover {
+  background: #142335;
+}
+
+.hero {
+  padding-top: 72px;
+}
+
+.hero h1 {
+  letter-spacing: -1.5px;
+}
+
+.panel,
+.data-card,
+#comparison {
+  background: var(--terminal-panel);
+  border-color: var(--terminal-border);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.16);
+}
+
+.data-card {
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.data-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--terminal-accent);
+}
+
+button,
+.button {
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+button:hover,
+.button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+select:focus,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--terminal-accent);
+  outline-offset: 3px;
+}
+
+.source {
+  color: var(--terminal-muted);
+}
+
+#earth-globe {
+  overflow: hidden;
+  border: 1px solid var(--terminal-border);
+  border-radius: 14px;
+  background: #080f1b;
+}
+
+#comparison {
+  text-align: left;
+}
+
+#comparison h2 {
+  font-size: clamp(25px, 5vw, 34px);
+}
+
+#gdpComparisonChart {
+  max-width: 100%;
+}
+
+@media (max-width: 600px) {
+  header {
+    padding: 14px 5%;
+  }
+
+  nav {
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  nav a {
+    padding: 7px 9px;
+    font-size: 13px;
+  }
+
+  .hero {
+    padding: 52px 0;
+  }
+
+  #comparison {
+    padding: 18px;
+  }
+}
+
+/* Global GDP chart: readable country labels */
+#comparison canvas#gdpComparisonChart {
+  display: block;
+  width: 100% !important;
+}
+
+#comparison canvas#gdpComparisonChart {
+  max-width: none;
+}
+
+#comparison .chart-scroll {
+  width: 100%;
+  max-height: 650px;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+/* EconoWorld Intelligence - Premium Financial Terminal */
+:root {
+  --ew-bg: #06101d;
+  --ew-panel: #0b1a2b;
+  --ew-border: #203750;
+  --ew-text: #e8f0ff;
+  --ew-muted: #91a5bd;
+  --ew-accent: #35c9bd;
+}
+
+body {
+  background:
+    radial-gradient(ellipse at 15% 0%, #102b40 0%, transparent 38%),
+    var(--ew-bg);
+  color: var(--ew-text);
+}
+
+header {
+  background: rgba(6, 16, 29, 0.96);
+  border-bottom: 1px solid var(--ew-border);
+  backdrop-filter: blur(12px);
+}
+
+.brand {
+  letter-spacing: 0.4px;
+}
+
+nav a {
+  color: var(--ew-muted);
+  text-decoration: none;
+  transition: color 0.2s ease, background 0.2s ease;
+}
+
+nav a:hover {
+  color: var(--ew-accent);
+  background: #12283b;
+  border-radius: 8px;
+}
+
+#comparison,
+#economicAnalysis {
+  background: rgba(11, 26, 43, 0.82);
+  border: 1px solid var(--ew-border);
+  border-radius: 18px;
+  margin: 24px auto;
+  padding: clamp(18px, 3vw, 32px);
+  box-shadow: 0 16px 42px rgba(0, 0, 0, 0.18);
+}
+
+#comparison h2,
+#economicAnalysis h2 {
+  letter-spacing: -0.5px;
+  margin-bottom: 8px;
+}
+
+#comparison h3,
+#economicAnalysis h3 {
+  color: #dceafa;
+  margin-bottom: 12px;
+}
+
+#comparison p,
+#economicAnalysis p {
+  color: var(--ew-muted);
+}
+
+.comparison-controls {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  align-items: center;
+  margin: 22px 0;
+}
+
+.comparison-controls label {
+  color: var(--ew-muted);
+  font-size: 13px;
+}
+
+.comparison-controls select,
+.comparison-controls button {
+  width: 100%;
+  min-width: 0;
+  border-radius: 9px;
+  padding: 12px;
+  font: inherit;
+}
+
+.comparison-controls select {
+  color: var(--ew-text);
+  background: #071321;
+  border: 1px solid var(--ew-border);
+}
+
+.comparison-controls button {
+  grid-column: 1 / -1;
+  color: #04151b;
+  background: var(--ew-accent);
+  border: 0;
+  font-weight: 700;
+  cursor: pointer;
+  transition: filter 0.2s ease, transform 0.2s ease;
+}
+
+.comparison-controls button:hover {
+  filter: brightness(1.1);
+  transform: translateY(-1px);
+}
+
+#comparisonResults article,
+#economicSummary article {
+  background: #081625;
+  border: 1px solid var(--ew-border);
+  border-radius: 12px;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+#economicSummary article h3 {
+  color: var(--ew-accent);
+}
+
+#economicSummary article p {
+  overflow-wrap: anywhere;
+}
+
+#comparison .chart-scroll,
+#economicAnalysis .chart-scroll {
+  background: #071321;
+  border: 1px solid var(--ew-border);
+  border-radius: 12px;
+  padding: 16px;
+}
+
+#growthFormula {
+  margin-top: 18px;
+  padding: 14px;
+  background: #0d2636;
+  border-left: 3px solid var(--ew-accent);
+  border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+  .comparison-controls {
+    grid-template-columns: 1fr;
+  }
+
+  .comparison-controls button {
+    grid-column: auto;
+  }
+
+  #comparison,
+  #economicAnalysis {
+    margin: 16px 10px;
+    padding: 16px;
+  }
+
+  #comparison .chart-scroll,
+  #economicAnalysis .chart-scroll {
+    padding: 10px;
+  }
+}
+
+/* Make World Bank source clearly visible */
+#economicSummary article small {
+  display: block !important;
+  color: #b8c9df !important;
+  font-size: 12px !important;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+  padding-top: 8px;
+  border-top: 1px solid #203750;
+  margin-top: 10px !important;
+}
+
+/* EconoWorld: Database Grid + World Economic Network */
+body {
+  background-color: #04101f;
+  background-image:
+    radial-gradient(ellipse at 50% 18%, rgba(0, 135, 255, 0.18), transparent 55%),
+    linear-gradient(rgba(32, 151, 255, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(32, 151, 255, 0.055) 1px, transparent 1px),
+    radial-gradient(circle at 20% 30%, rgba(0, 210, 255, 0.09), transparent 24%),
+    radial-gradient(circle at 80% 65%, rgba(0, 100, 255, 0.10), transparent 28%);
+  background-size:
+    auto,
+    32px 32px,
+    32px 32px,
+    auto,
+    auto;
+  background-attachment: fixed;
+}
+
+/* Subtle digital network glow */
+#comparison,
+#economicAnalysis {
+  background-color: rgba(7, 23, 41, 0.91);
+  background-image:
+    radial-gradient(ellipse at top right, rgba(0, 132, 255, 0.09), transparent 48%),
+    linear-gradient(135deg, rgba(20, 100, 180, 0.035), transparent 60%);
+  border-color: rgba(55, 151, 225, 0.25);
+  backdrop-filter: blur(3px);
+}
+
+#comparison .chart-scroll,
+#economicAnalysis .chart-scroll {
+  background-color: rgba(3, 15, 29, 0.88);
+  border-color: rgba(55, 151, 225, 0.22);
+}
+
+header {
+  background: rgba(3, 13, 26, 0.96);
+  border-bottom-color: rgba(55, 151, 225, 0.3);
+}
+
+
+/* EconoWorld country intelligence panel */
+.globe-country-details {
+  max-width: 1100px;
+  margin: 18px auto 30px;
+  padding: 22px;
+  color: #eaf4ff;
+  background: linear-gradient(135deg, rgba(10, 29, 53, .96), rgba(5, 15, 30, .96));
+  border: 1px solid rgba(53, 201, 255, .3);
+  border-radius: 18px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, .22);
+}
+.globe-country-details h3 { margin: 8px 0 12px; color: #fff; }
+.globe-country-details p { line-height: 1.65; }
+.globe-country-details .country-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+.globe-country-details .metric {
+  padding: 14px;
+  background: rgba(53, 201, 255, .07);
+  border: 1px solid rgba(53, 201, 255, .18);
+  border-radius: 12px;
+}
+.globe-country-details .metric span {
+  display: block;
+  color: #9eb8d3;
+  font-size: .82rem;
+  margin-bottom: 7px;
+}
+.globe-country-details .metric strong { font-size: 1.05rem; overflow-wrap: anywhere; }
+.globe-country-details small { display: block; color: #91a5bd; margin-top: 16px; }
+@media (max-width: 600px) {
+  .globe-country-details { margin: 14px 10px 24px; padding: 16px; }
+  .globe-country-details .country-metrics { grid-template-columns: 1fr; }
+}
+
+/* EconoWorld Premium Global Economy Wallpaper */
+body {
+  background-color: #030916;
+  background-image:
+    linear-gradient(
+      135deg,
+      rgba(3, 10, 25, 0.88),
+      rgba(5, 20, 42, 0.78),
+      rgba(2, 7, 17, 0.93)
+    ),
+    url("assets/economic-database-wallpaper.png");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+/* Keep the page readable over the wallpaper */
+header {
+  background: rgba(5, 15, 30, 0.88);
+  backdrop-filter: blur(12px);
+}
+
+/* EconoWorld Intelligence - Economic Database Wallpaper */
+body {
+    background-color: #030916;
+    background-image:
+        linear-gradient(
+            rgba(3, 9, 22, 0.48),
+            rgba(3, 9, 22, 0.72)
+        ),
+        url("assets/economic-database-wallpaper.png");
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+/* Premium transparent header */
+header {
+    background: rgba(5, 15, 30, 0.82);
+    backdrop-filter: blur(10px);
+}
+/* Premium Glass Panels for Economic Analysis */
+#comparison,
+#economicAnalysis {
+    background: rgba(5, 15, 32, 0.90);
+    border: 1px solid rgba(70, 170, 255, 0.28);
+    border-radius: 18px;
+    padding: 24px;
+    margin: 28px 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+}
+
+/* Clear headings and readable text */
+#comparison h2,
+#economicAnalysis h2 {
+    color: #70c8ff;
+    margin-bottom: 12px;
+}
+
+#comparison p,
+#economicAnalysis p {
+    color: #d5e5f7;
+    line-height: 1.7;
+}
+
+/* Responsive spacing for mobile */
+@media (max-width: 600px) {
+    #comparison,
+    #economicAnalysis {
+        padding: 17px;
+        margin: 20px 10px;
+        border-radius: 14px;
+    }
+}
+/* FINAL WALLPAPER PANEL OVERRIDE */
+#comparison,
+#economicAnalysis {
+    display: block !important;
+    position: relative;
+    isolation: isolate;
+    background: rgba(2, 10, 25, 0.96) !important;
+    border: 1px solid rgba(65, 170, 255, 0.55) !important;
+    border-radius: 20px !important;
+    margin: 28px 14px !important;
+    padding: 24px !important;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45) !important;
+    color: #eaf4ff !important;
+}
+
+#comparison h2,
+#economicAnalysis h2 {
+    color: #70c8ff !important;
+}
+
+#comparison p,
+#economicAnalysis p {
+    color: #d5e5f7 !important;
+}
+
+@media (max-width: 600px) {
+    #comparison,
+    #economicAnalysis {
+        margin: 18px 8px !important;
+        padding: 16px !important;
+    }
+}
+/* ===============================
+   GLOBAL ECONOMIC HEATMAP
+================================ */
+
+#economicHeatmap {
+  margin: 36px auto;
+  padding: 28px;
+  max-width: 1400px;
+  border: 1px solid rgba(88, 166, 255, 0.22);
+  border-radius: 20px;
+  background:
+    radial-gradient(ellipse at top right, rgba(24, 119, 242, 0.13), transparent 48%),
+    rgba(8, 18, 34, 0.94);
+  box-shadow: 0 18px 55px rgba(0, 0, 0, 0.25);
+}
+
+#economicHeatmap h2 {
+  margin: 8px 0 12px;
+  color: #f0f6fc;
+  font-size: clamp(1.7rem, 4vw, 2.4rem);
+}
+
+#economicHeatmap > p:not(.eyebrow):not(.source) {
+  color: #a9bbd0;
+  line-height: 1.7;
+}
+
+#economicHeatmap .comparison-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 18px;
+}
+
+#economicHeatmap label {
+  color: #c9d8ea;
+  font-weight: 600;
+}
+
+#economicHeatmap select,
+#economicHeatmap button {
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid #294563;
+  border-radius: 10px;
+  color: #f0f6fc;
+  background: #10243c;
+}
+
+#economicHeatmap button {
+  cursor: pointer;
+  border-color: #2785ff;
+  background: linear-gradient(135deg, #1769d2, #1684e8);
+  font-weight: 700;
+}
+
+#economicHeatmap button:disabled {
+  cursor: wait;
+  opacity: 0.65;
+}
+
+#heatmapStatus {
+  margin: 16px 0;
+  color: #80c7ff;
+  font-size: 0.95rem;
+}
+
+#heatmapLegend {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 16px 0;
+  color: #a9bbd0;
+  font-size: 0.85rem;
+}
+
+#heatmapLegend::after {
+  content: "";
+  position: absolute;
+}
+
+.heatmap-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.heatmap-tile {
+  min-width: 0;
+  padding: 15px;
+  overflow-wrap: anywhere;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 13px;
+  background: rgba(
+    calc(18 + var(--heat, 0.5) * 25),
+    calc(45 + var(--heat, 0.5) * 85),
+    calc(75 + var(--heat, 0.5) * 130),
+    0.9
+  );
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.heatmap-tile:hover {
+  transform: translateY(-3px);
+  border-color: #80c7ff;
+}
+
+.heatmap-tile h3 {
+  margin: 0 0 10px;
+  color: #ffffff;
+  font-size: 0.95rem;
+}
+
+.heatmap-tile p {
+  margin: 0 0 8px;
+  color: #ffffff;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.heatmap-tile small {
+  color: #d1e3f5;
+  font-size: 0.78rem;
+}
+
+#economicHeatmap .source {
+  margin-top: 20px;
+  color: #91a7bf;
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  #economicHeatmap {
+    margin: 20px 10px;
+    padding: 18px;
+  }
+
+  #economicHeatmap .comparison-controls {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  #economicHeatmap select,
+  #economicHeatmap button {
+    width: 100%;
+  }
+
+  .heatmap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+  }
+
+  .heatmap-tile {
+    padding: 11px;
+  }
+}
+
+/* Interactive 2D World Map */
+#world-map-section {
+  width: min(1200px, 94%);
+  margin: 48px auto;
+  padding: 24px;
+  border: 1px solid rgba(53, 201, 255, 0.22);
+  border-radius: 20px;
+  background: rgba(8, 22, 40, 0.88);
+  box-sizing: border-box;
+}
+
+#interactive-world-map {
+  width: 100%;
+  min-height: 300px;
+  margin-top: 16px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #071525;
+}
+
+#interactive-world-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+#interactive-world-map .country {
+  fill: #174566;
+  stroke: #54bce8;
+  stroke-width: 0.55;
+  cursor: pointer;
+  transition: fill 0.18s ease;
+}
+
+#interactive-world-map .country:hover {
+  fill: #26b9d8;
+}
+
+#interactive-world-map .country.selected {
+  fill: #41e0bd;
+}
+
+#world-map-status,
+#world-map-country-details {
+  margin-top: 14px;
+  color: #c8d9e8;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  #world-map-section {
+    padding: 14px;
+  }
+
+  #interactive-world-map {
+    min-height: 200px;
+  }
+}
+
+/* Fix visibility and sizing of the interactive world map */
+#interactive-world-map {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 220px;
+  overflow: hidden;
+  position: relative;
+}
+
+#interactive-world-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  min-height: 220px;
+  max-width: 100%;
+  overflow: visible;
+}
+
+#interactive-world-map .country {
+  fill: #174566;
+  stroke: #54bce8;
+  stroke-width: 0.65;
+  vector-effect: non-scaling-stroke;
+}
+
+#interactive-world-map .country:hover,
+#interactive-world-map .country:focus {
+  fill: #26b9d8;
+  outline: none;
+}
+
+#interactive-world-map .country.selected {
+  fill: #41e0bd;
+}
+
+/* Make the actual interactive map visible above the background */
+#interactive-world-map {
+  position: relative;
+  z-index: 2;
+  background: #071525;
+  border: 1px solid rgba(84, 188, 232, 0.5);
+  min-height: 220px;
+}
+
+#interactive-world-map svg {
+  position: relative;
+  z-index: 3;
+  background: #071525;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#interactive-world-map .country {
+  fill: #174566 !important;
+  stroke: #8adfff !important;
+  stroke-width: 0.7;
+  cursor: pointer;
+}
+
+#interactive-world-map .country:hover,
+#interactive-world-map .country:focus {
+  fill: #26b9d8 !important;
+}
+
+#interactive-world-map .country.selected {
+  fill: #41e0bd !important;
+}
+
+/* Final map contrast fix */
+#interactive-world-map .country {
+  fill: #176b91 !important;
+  stroke: #b1eaff !important;
+  stroke-width: 0.8px !important;
+  opacity: 1 !important;
+}
+
+#interactive-world-map .country:hover,
+#interactive-world-map .country:focus {
+  fill: #27c7d9 !important;
+}
+#interactive-world-map .country.selected 
+{
+  fill: #45e0b5 !important;
+
+}
+/* EconoWorld Animated Earth & Space Background */
+body {
+  background-color: #030814;
+  background-image:
+    radial-gradient(ellipse at 50% 0%, rgba(20, 91, 160, 0.28), transparent 55%),
+    radial-gradient(circle at 15% 25%, rgba(69, 153, 255, 0.10) 0 1px, transparent 2px),
+    radial-gradient(circle at 80% 65%, rgba(109, 203, 255, 0.12) 0 1px, transparent 2px),
+    radial-gradient(ellipse at 85% 15%, rgba(35, 90, 180, 0.12), transparent 40%);
+  background-size: auto, 97px 113px, 137px 149px, auto;
+  background-attachment: fixed;
+  animation: econoSpaceGlow 12s ease-in-out infinite alternate;
+}
+
+@keyframes econoSpaceGlow {
+  from { background-color: #030814; }
+  to { background-color: #07162b; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body { animation: none; }
+}

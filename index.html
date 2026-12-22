@@ -1,0 +1,206 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EconoWorld Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/globe.gl"></script>
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#">EconoWorld <span>Intelligence</span></a>
+    <nav>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+<section id="earth-section">
+  <div class="earth-heading">
+    <h2>🌍 EconoWorld Global Explorer</h2>
+    <p>Explore the world's economy in 3D</p>
+  </div>
+  <div id="earth-globe"></div>
+  <div id="globe-country-details" class="globe-country-details" aria-live="polite">
+    <p class="eyebrow">COUNTRY INTELLIGENCE</p>
+    <h3>Choose a country</h3>
+    <p>Tap a glowing country marker on the globe to explore its economy.</p>
+  </div>
+</section>
+
+<section id="world-map-section">
+  <div class="earth-heading">
+    <h2>🗺️ Interactive World Map</h2>
+    <p>Tap a country to explore its economy.</p>
+  </div>
+  <div id="world-map-status" role="status">World map is loading...</div>
+  <div id="interactive-world-map"></div>
+  <div id="world-map-country-details" aria-live="polite">
+    <p>Select a country on the map to see its economic information.</p>
+  </div>
+</section>
+
+    <section class="hero">
+      <p class="eyebrow">GLOBAL ECONOMIC INTELLIGENCE</p>
+      <h1>Understand the World.<br><span>Decode the Economy.</span></h1>
+      <p>Explore economic data, compare countries and understand our changing world.</p>
+      <a class="button" href="#dashboard">Explore Dashboard ↓</a>
+    </section>
+
+    <section id="dashboard">
+      <p class="eyebrow">ECONOMIC DATA</p>
+      <h2>Global Economy Dashboard</h2>
+      <p>Select a country to explore its latest available GDP data.</p>
+
+      <div class="panel">
+        <label for="countrySelect">Choose a country</label>
+        <select id="countrySelect">
+          <option value="IND">India</option>
+          <option value="USA">United States</option>
+          <option value="CHN">China</option>
+          <option value="JPN">Japan</option>
+          <option value="DEU">Germany</option>
+          <option value="BRA">Brazil</option>
+        </select>
+        <button id="loadButton">Load Data</button>
+        <p id="status" role="status">Ready to explore.</p>
+
+        <div class="data-grid">
+          <article class="data-card">
+            <p>Country</p>
+            <h3 id="countryName">India</h3>
+          </article>
+          <article class="data-card">
+            <p>GDP (current US$)</p>
+            <h3 id="gdpValue">--</h3>
+          </article>
+          <article class="data-card">
+            <p>Data year</p>
+            <h3 id="gdpYear">--</h3>
+          </article>
+        </div>
+        <p class="source">Source: World Bank Open Data API</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <p class="eyebrow">OUR MISSION</p>
+      <h2>Economic intelligence for everyone.</h2>
+      <p>Our vision is to make global economic information easier to explore and understand.</p>
+    </section>
+  </main>
+
+  <footer id="about-footer">
+    <p>© 2026 EconoWorld Intelligence · Early prototype</p>
+ 
+    <section id="comparison">
+      <p class="eyebrow">COUNTRY COMPARISON</p>
+      <h2>Compare Economies</h2>
+      <p>Compare the latest available GDP data for two countries.</p>
+
+      <div class="comparison-controls">
+        <label for="countryOne">First country</label>
+        <select id="countryOne"></select>
+
+        <label for="countryTwo">Second country</label>
+        <select id="countryTwo"></select>
+
+        <button id="compareButton" type="button">Compare Countries</button>
+      </div>
+
+      <div id="comparisonResults" aria-live="polite">
+        Choose two countries to begin.
+      </div>
+      <div class="chart-scroll" style="position: relative; height: 650px; margin-top: 24px;">
+        <h3>Global GDP Ranking — All Available Countries</h3>
+        <canvas id="gdpComparisonChart"></canvas>
+      </div>
+    </section>
+
+    <section id="economicHeatmap">
+      <p class="eyebrow">GLOBAL DATA VISUALIZATION</p>
+      <h2>Global Economic Heatmap</h2>
+      <p>Explore the latest available economic indicators by country.</p>
+
+      <div class="comparison-controls">
+        <label for="heatmapIndicator">Choose indicator</label>
+        <select id="heatmapIndicator">
+          <option value="NY.GDP.MKTP.KD.ZG">Real GDP growth (%)</option>
+          <option value="FP.CPI.TOTL.ZG">Inflation (%)</option>
+          <option value="SP.POP.TOTL">Population</option>
+        </select>
+        <button id="loadHeatmap" type="button">Load Heatmap Data</button>
+      </div>
+
+      <label for="heatmapSearch">Search country</label>
+      <input
+        id="heatmapSearch"
+        type="search"
+        placeholder="Type a country name..."
+        autocomplete="off"
+      />
+
+      <p id="heatmapStatus" role="status">Choose an indicator and load data.</p>
+      <div id="heatmapLegend" aria-label="Heatmap colour legend">
+        <span>Lower values</span>
+        <span>Higher values</span>
+      </div>
+      <div id="heatmapGrid" class="heatmap-grid" aria-live="polite"></div>
+      <p class="source">Source: World Bank Open Data API. Countries may have different latest data years.</p>
+    </section>
+
+    <section id="economicAnalysis">
+      <p class="eyebrow">ECONOMIC ANALYTICS</p>
+      <h2>Economic Growth & Inflation</h2>
+      <p>Compare real economic indicators using World Bank data.</p>
+
+      <div id="economicSummary" aria-live="polite">
+        Select two countries above and press Compare Countries.
+      </div>
+
+      <div class="chart-scroll" style="position: relative; height: 320px; margin-top: 24px;">
+        <h3>GDP Comparison</h3>
+        <canvas id="economicBarChart"></canvas>
+      </div>
+
+      <div class="chart-scroll" style="position: relative; height: 360px; margin-top: 24px;">
+        <h3>Historical GDP Growth</h3>
+        <canvas id="economicHistoryChart"></canvas>
+      </div>
+
+      <div class="chart-scroll" style="position: relative; height: 320px; margin-top: 24px;">
+        <h3>Inflation Rate Comparison</h3>
+        <canvas id="inflationChart"></canvas>
+      </div>
+
+      <div class="chart-scroll" style="position: relative; height: 420px; margin-top: 28px;">
+        <h3>Top 10 Developed Countries by HDI</h3>
+        <p>UNDP Human Development Report 2025 · HDI data for 2023</p>
+        <canvas id="hdiTop10Chart"></canvas>
+        <p class="source">Source: UNDP Human Development Report 2025. HDI combines health, education and standard of living.</p>
+      </div>
+
+      <div class="chart-scroll" style="position: relative; height: 420px; margin-top: 28px;">
+        <h3>Top 10 Largest Economies by GDP</h3>
+        <p>Countries ranked by latest available nominal GDP</p>
+        <canvas id="top10GdpChart"></canvas>
+        <p id="top10GdpStatus" class="source" role="status">Loading World Bank GDP data...</p>
+        <p class="source">Source: World Bank Open Data API. GDP is measured in current US dollars.</p>
+      </div>
+
+      <p id="growthFormula">
+        GDP growth (%) = ((Current-year GDP - Previous-year GDP) / Previous-year GDP) × 100
+      </p>
+    </section>
+ </footer>
+
+
+</body>
+</html>
