@@ -5,6 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>EconoWorld Intelligence</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#071a2b">
   <link rel="stylesheet" href="style.css">
   <script src="https://cdn.jsdelivr.net/npm/globe.gl"></script>
   <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
@@ -201,6 +203,17 @@
     </section>
  </footer>
 
+
+
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("EconoWorld PWA ready!"))
+      .catch(error => console.error("Service Worker error:", error));
+  });
+}
+</script>
 
 </body>
 </html>
