@@ -24,11 +24,10 @@ jobs:
           java-version: '21'
 
       - name: Setup Android SDK
-      - name: Setup Android SDK
         uses: android-actions/setup-android@v3
         with:
           accept-android-sdk-licenses: true
-          log-accepted-android-sdk-licenses: false        uses: android-actions/setup-android@v3
+          log-accepted-android-sdk-licenses: false
 
       - name: Setup Node.js
         uses: actions/setup-node@v4
