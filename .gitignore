@@ -1,0 +1,16 @@
+node_modules/
+android/.gradle/
+android/local.properties
+android/**/build/
+backups/
+*.backup
+*.backup*
+*.before-*
+*-backup.*
+index-backup.html
+style-before-space.css
+.DS_Store
+*.keystore
+
+*-backup
+*.final-review-backup

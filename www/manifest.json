@@ -1,0 +1,19 @@
+{
+  "name": "EconoWorld Intelligence",
+  "short_name": "EconoWorld",
+  "description": "Explore global economic data and intelligence.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#071a2b",
+  "theme_color": "#071a2b",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "assets/econoworld-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
